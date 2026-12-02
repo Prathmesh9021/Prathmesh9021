@@ -1,25 +1,18 @@
- Hi 👋, I'm [Prathmesh Shingare]
+# Hi, I'm Prathmesh Shingare 👋
 
- 👤 About Me
+BCA student from Maharashtra, India, looking for an entry-level
+Python / Data Science role.
 
-- 🎓 BCA Student
-- 💻 Learning Data Science
-- 🤖 Learning GenAI & Agentic AI
-- 🐍 Python Programmer
+## What I'm working on
+- Building a foundation in Python, SQL, Machine Learning and Deep Learning
+- Learning Generative AI and Agentic AI
 
- 🚀 Current Focus
+## Skills
+- **Languages:** Python, SQL, C, C++, Java (basic)
+- **Data & ML:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn
+- **Web:** Django
+- **Tools:** MySQL, Git, GitHub
 
-- Python
-- SQL
-- Machine Learning
-- Deep Learning
-- GenAI
-
- 🛠 Skills
-- Python
-- Pandas
-- Numpy
-- Matplotlib
-- SQL
-- Git
-- Github
+## Connect
+- LinkedIn: [your profile URL]
+- Email: [your email]
