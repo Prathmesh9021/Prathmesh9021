@@ -14,5 +14,5 @@ Python / Data Science role.
 - **Tools:** MySQL, Git, GitHub
 
 ## Connect
-- LinkedIn: [your profile URL]
-- Email: [your email]
+- LinkedIn: [www.linkedin.com/in/prathmesh-shingare]
+- Email: [prathemeshshingare@gmail.com]
